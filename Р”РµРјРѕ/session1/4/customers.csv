@@ -1,0 +1,6 @@
+customer_id,name,age,gender,postal_code,email,phone,status,join_date,last_purchase_date,total_spent,avg_order_value,frequency,preferred_category,churn_status
+201,Ivan Ivanov,30,M,12345,ivan@example.com,+79991234567,active,2022-01-10,2024-04-10,500.0,50.0,10,Выпечка,no churn
+202,Maria Petrova,25,F,23456,maria@example.com,+79997654321,active,2023-05-15,2024-09-20,300.0,30.0,10,Хлеб,no churn
+203,Sergey Smirnov,40,M,34567,sergey@example.com,+79990001122,inactive,2021-11-01,2023-12-30,150.0,25.0,6,Тарты,churn
+204,Anna Volkova,28,F,45678,anna@example.com,+79995554433,active,2022-06-20,2024-08-01,400.0,40.0,10,Выпечка,no churn
+205,Pavel Kuznetsov,35,M,56789,pavel@example.com,+79998887766,inactive,2020-03-15,2022-10-15,100.0,20.0,5,Хлеб,churn

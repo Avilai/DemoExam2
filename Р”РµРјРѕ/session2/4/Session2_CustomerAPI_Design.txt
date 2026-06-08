@@ -1,0 +1,96 @@
+Endpoint: /api/customers
+
+Description:
+RESTful endpoint for managing customers in Belle Croissant Lyonnais system.
+
+Operations:
+
+1) GET /api/customers
+   - Description: Retrieve a paginated list of customers.
+   - Query parameters (optional):
+       - page: int (default=1)
+       - per_page: int (default=25)
+       - loyalty_status: string (filter)
+       - search: string (search by name/email/phone)
+   - Response (200 OK):
+     {
+       "page": 1,
+       "per_page": 25,
+       "total": 123,
+       "customers": [
+         {
+           "customer_id": 1,
+           "name": "Anna",
+           "email": "anna@mail.com",
+           "phone": "+33612345678",
+           "loyalty_status": "Gold",
+           "join_date": "2022-01-10T10:12:00Z"
+         }
+       ]
+     }
+
+2) GET /api/customers/{customer_id}
+   - Description: Retrieve a single customer by ID.
+   - Response (200 OK):
+     {
+       "customer_id": 1,
+       "name": "Anna",
+       "email": "anna@mail.com",
+       "phone": "+33612345678",
+       "loyalty_status": "Gold",
+       "total_spent": 120.5,
+       "avg_order_value": 20.1,
+       "frequency": 0.17,
+       "preferred_category": "Выпечка"
+     }
+   - Errors:
+     - 404 Not Found if customer does not exist.
+
+3) POST /api/customers
+   - Description: Create a new customer record.
+   - Request body (JSON, required fields marked *):
+     {
+       "name": "John Doe",            /* *string */
+       "email": "john@example.com",   /* string, email format */
+       "phone": "+33698765432",       /* string, optional */
+       "loyalty_status": "Basic"      /* string, optional, default 'Basic' */
+     }
+   - Response:
+     - 201 Created with created resource in body.
+     - 400 Bad Request for validation errors (missing name, invalid email).
+
+4) PUT /api/customers/{customer_id}
+   - Description: Update an existing customer.
+   - Request body (JSON, partial allowed):
+     {
+       "email": "new@mail.com",
+       "phone": "+33600000000",
+       "loyalty_status": "Silver"
+     }
+   - Response:
+     - 200 OK with updated customer object.
+     - 400 Bad Request for validation errors.
+     - 404 Not Found if customer does not exist.
+
+5) DELETE /api/customers/{customer_id}
+   - Description: Soft-delete or permanently delete a customer (choose strategy).
+   - Response:
+     - 204 No Content on success.
+     - 404 Not Found if customer does not exist.
+
+Validation rules & types:
+ - name: non-empty string (max 255 chars)
+ - email: valid email or null
+ - phone: string digits plus leading +, max 20 chars
+ - loyalty_status: enum ['Basic','Silver','Gold']
+
+Authentication & security:
+ - Require Bearer token (JWT) for write operations (POST, PUT, DELETE).
+ - Read operations (GET) may be allowed for internal network or require auth.
+ - Rate-limit API for public access.
+
+Notes on implementation:
+ - Use pagination and filtering on GET /api/customers.
+ - Support JSON request/response; use HTTP status codes properly.
+ - Consider soft-delete via 'is_deleted' flag and record 'deleted_at' timestamp.
+ - Ensure input validation and proper error messages in JSON format.

@@ -1,0 +1,11 @@
+customer_id,customer_name,age,gender,postal_code,email,phone_number,member_status,join_date,last_purchase_date,total_spent,avg_order_value,frequency,preferred_category,churn_status
+1,Marie Dupont,29,F,69001,marie.dupont@example.com,+33612345678,Gold,2022-01-12,2024-08-01,480.0,24.0,20,Pastry,Active
+2,Jean Martin,35,M,69002,jean.martin@example.com,+33623456789,Silver,2022-03-10,2024-06-15,320.0,16.0,20,Bread,Active
+3,Lucie Bernard,42,F,69003,lucie.bernard@example.com,+33634567890,Basic,2021-09-05,2024-05-12,150.0,10.0,15,Tart,Churned
+4,Paul Lambert,24,M,69004,paul.lambert@example.com,+33645678901,Silver,2023-01-08,2024-07-10,210.0,14.0,15,Pastry,Active
+5,Emma Dubois,31,F,69005,emma.dubois@example.com,+33656789012,Gold,2021-12-01,2024-06-20,520.0,26.0,20,Bread,Active
+6,Alexandre Lefevre,28,M,69006,alexandre.lefevre@example.com,+33667890123,Basic,2022-02-18,2024-04-22,140.0,14.0,10,Pastry,Churned
+7,Claire Moreau,39,F,69007,claire.moreau@example.com,+33678901234,Silver,2023-03-12,2024-07-01,270.0,18.0,15,Tart,Active
+8,Julien Girard,33,M,69008,julien.girard@example.com,+33689012345,Basic,2021-11-22,2024-05-10,190.0,12.0,16,Bread,Churned
+9,Sophie Laurent,45,F,69009,sophie.laurent@example.com,+33690123456,Gold,2022-06-01,2024-07-25,610.0,30.0,20,Pastry,Active
+10,Thomas Robert,27,M,69010,thomas.robert@example.com,+33601234567,Silver,2023-04-01,2024-08-03,350.0,17.5,20,Tart,Active

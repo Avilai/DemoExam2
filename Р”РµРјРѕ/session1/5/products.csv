@@ -1,0 +1,11 @@
+product_id,name,category,ingredients,price,cost,seasonal,active,release_date
+1,Product1,Beverages,Water,Sugar,5,2,0,1,2022-01-31
+2,Product2,Snacks,Flour,Salt,10,5,1,1,2022-02-28
+3,Product3,Desserts,Milk,Sugar,15,7,0,1,2022-03-31
+4,Product4,Beverages,Water,Flavor,20,8,1,1,2022-04-30
+5,Product5,Snacks,Flour,Sugar,25,10,0,1,2022-05-31
+6,Product6,Desserts,Milk,Chocolate,30,12,1,1,2022-06-30
+7,Product7,Beverages,Water,Lemon,12,6,0,1,2022-07-31
+8,Product8,Snacks,Flour,Butter,18,9,1,1,2022-08-31
+9,Product9,Desserts,Milk,Cream,22,11,0,1,2022-09-30
+10,Product10,Beverages,Water,Orange,8,4,1,1,2022-10-31

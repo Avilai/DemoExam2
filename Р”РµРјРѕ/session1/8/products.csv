@@ -1,0 +1,11 @@
+product_id,product_name,category,ingredients,price,cost,seasonal_factor,active_status,release_date
+1,Butter Croissant,Pastry,Flour;Butter;Yeast,2.5,1.0,1.0,1,2024-01-15
+2,Chocolate Croissant,Pastry,Flour;Butter;Chocolate,3.0,1.2,1.2,1,2024-02-01
+3,Almond Croissant,Pastry,Flour;Butter;Almond,3.5,1.5,0.8,1,2024-03-10
+4,Cheese Croissant,Pastry,Flour;Butter;Cheese,3.0,1.1,1.1,1,2024-01-20
+5,Spinach Croissant,Pastry,Flour;Butter;Spinach,2.8,1.2,0.7,1,2024-02-15
+6,Ham Croissant,Pastry,Flour;Butter;Ham,3.2,1.5,1.0,1,2024-03-01
+7,Raspberry Croissant,Pastry,Flour;Butter;Raspberry,3.3,1.3,1.3,1,2024-02-25
+8,Pecan Croissant,Pastry,Flour;Butter;Pecan,3.6,1.6,0.9,1,2024-01-30
+9,Plain Croissant,Pastry,Flour;Butter,2.0,0.8,1.0,1,2024-01-01
+10,Blueberry Croissant,Pastry,Flour;Butter;Blueberry,3.4,1.4,1.2,1,2024-03-05

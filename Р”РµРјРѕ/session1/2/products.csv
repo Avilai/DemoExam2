@@ -1,0 +1,11 @@
+product_id,product_name,category,ingredients,price,cost,seasonal_indicator,active_status,release_date
+101,Croissant Classic,Pastry,Flour;Butter;Sugar,4.5,2.1,No,Active,2022-03-15
+102,Pain au Chocolat,Pastry,Flour;Butter;Chocolate,3.2,1.8,No,Active,2022-04-10
+103,Baguette Tradition,Bread,Flour;Yeast;Salt,2.8,1.0,No,Active,2022-02-05
+104,Tarte aux Pommes,Tart,Apple;Sugar;Butter,5.0,2.5,Yes,Active,2023-09-01
+105,Mini Croissant,Pastry,Flour;Butter;Sugar,1.8,0.9,No,Active,2021-11-20
+106,Choco Muffin,Pastry,Flour;Cocoa;Eggs,3.5,1.7,Yes,Active,2023-02-14
+107,Whole Wheat Bread,Bread,WholeWheat;Yeast;Salt,2.0,0.9,No,Active,2022-05-01
+108,Lemon Tart,Tart,Lemon;Butter;Eggs,6.2,3.1,Yes,Active,2023-06-10
+109,Sourdough Bread,Bread,Flour;Yeast;Salt,3.0,1.5,No,Active,2022-01-25
+110,Almond Croissant,Pastry,Flour;Almond;Butter,4.8,2.2,No,Active,2023-03-05

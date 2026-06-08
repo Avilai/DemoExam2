@@ -1,0 +1,6 @@
+customer_id,name,age,gender,postal_code,email,phone,member_status,join_date,last_purchase,total_spent,avg_order_value,frequency,fav_category,churn_status
+1,Anna Smith,28,F,10001,anna@example.com,555-1234,Active,2023-01-15,2025-09-20,250,12.5,20,Pastry,0
+2,John Doe,35,M,10002,john@example.com,555-5678,Active,2023-02-01,2025-09-15,300,15,20,Pastry,0
+3,Emily Davis,42,F,10003,emily@example.com,555-8765,Active,2023-03-10,2025-09-12,150,10,15,Pastry,1
+4,Michael Brown,31,M,10004,michael@example.com,555-4321,Active,2023-04-05,2025-09-18,400,20,20,Pastry,0
+5,Linda Johnson,26,F,10005,linda@example.com,555-2468,Active,2023-05-15,2025-09-10,180,12,15,Pastry,1

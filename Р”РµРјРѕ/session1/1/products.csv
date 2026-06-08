@@ -1,0 +1,5 @@
+product_id,name,category,ingredients,price,cost,seasonal_factor,active_status,release_date
+1001,Chocolate Cake,Desserts,"flour,sugar,cocoa,butter",15.0,7.5,1,True,2022-01-10
+1002,Apple Pie1,Desserts,"flour,sugar,apple,butter",20.0,10.0,0.8,True,2021-11-05
+1003,Green Tea,Beverages,"tea leaves,water",5.0,1.0,0.5,True,2023-02-20
+1004,Coffee,Beverages,"coffee beans,water",6.0,1.2,0.6,False,2022-05-15

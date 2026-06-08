@@ -1,0 +1,5 @@
+customer_id,name,age,gender,postal_code,email,phone_number,membership_status,join_date,last_purchase_date,total_spent,avg_order_value,frequency,preferred_category,churn_status
+1,Alice,25,F,12345,alice@example.com,+1 (234) 567-8900,Active,1/15/2023,6/1/2023,250,25,10,Desserts,No
+2,Bob,,M,54321,bob@example.com,,Inactive,2/10/2023,,150,15,5,Beverages,Yes
+3,Charlie,35,M,67890,charlie@example.com,123-456-7890,Active,3/5/2023,7/10/2023,300,30,10,Desserts,No
+4,David,,M,98765,david@example.com,(555) 666 7777,Active,1/20/2023,5/25/2023,180,20,9,Beverages,No
